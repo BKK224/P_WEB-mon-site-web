@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Sweet Nana</title>
+</head>
+<body>
+    <h1>Une question? Un avis?</h1>
+    <p>Dites-nous tout!</p>
+    <form>
+        <fieldset>
+            <legend>Vos coordonnées</legend>
+            <div class="form-row">
+                <label for="nom-id">Nom</label>
+                <input type="text" id="nom-id" name="nom" required maxlength="40">
+            </div>
+            <div class="form-row">
+                <label for="prenom-id">Prénom</label>
+                <input type="text" id="prenom-id" name="prenom" required maxlength="20">
+            </div>
+            <div class="form-row">
+                <label for="email-id">Email</label>
+                <input type="email" id="email-id" name="email" required>
+            </div>
+            <div class="form-row">
+                <label for="tel-id">Téléphone</label>
+                <input type="tel" id="tel-id" name="tel">
+            </div>
+
+            <input type="submit" value="Envoyer">
+        </fieldset>
+    </form>
+</body>
+</html>
