@@ -1,0 +1,24 @@
+ul {
+    list-style-type: none;
+}
+body{
+    background-color: rgb(244, 194, 194, 0.4);
+}
+
+body{
+    color: rgb(84, 54, 54);
+}
+
+.imageindex{
+    display:flex;
+    border-radius: 20px;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-items: center;
+    gap:15px;
+}
+
+.imageintro{
+    border-radius: 20px;
+}
