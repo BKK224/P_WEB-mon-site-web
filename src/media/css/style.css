@@ -6,6 +6,7 @@ body{
     background-color: rgb(244, 194, 194, 0.4);
     color: rgb(84, 54, 54);
 }
+
 h1{
     text-align: center;
 }
@@ -16,7 +17,7 @@ h1{
 header{  
     display: flex;
     font-size: x-large;
-    justify-content:space-between;
+    justify-content: space-between;
     align-items: center;
     gap: 20px;
     background-color: pink;
@@ -32,7 +33,11 @@ header p{
     margin-right: 10px;
     
 }
-.lienrecettes{
+header > a{
+    width: 90px;
+    height: 90px;
+}
+.lien-recettes{
     width: 180px;
     margin: 20px;
     border: 5px;
@@ -67,23 +72,23 @@ footer{
     height: 30px;
     color: rgb(84, 54, 54);
 }
-.liens-footer {
+.liens-footer{
     display: flex;
     flex-direction: row;
+    justify-content: space-evenly;
     align-items: center;
-    justify-content: space-around;
     margin: 10px;
-
+    
 }
 .liens-footer a{
-    display: inline-block;
+    display: flex;
     width: fit-content;
     flex-wrap: nowrap;
     padding: 8px;
     border: 1px solid;
     border-radius: 10px;
     text-decoration: none;
-    margin-right: 10%;
+    margin-right: 85px;
 }
 .copyright{
     background-color: whitesmoke;
@@ -94,7 +99,19 @@ footer{
 
 
 /* Page Index*/
-.imageindex{
+
+.image-main {
+    display: flex;
+    justify-content: center;
+    align-items: center;   
+}
+
+.image-main img {
+    width: 650px;
+    height: 300px;
+    margin: 30px;
+}
+.image-index{
     display:flex;
     flex-direction: row;
     border-radius: 20px;
@@ -104,18 +121,32 @@ footer{
     gap: 2rem;
     margin: 50px;
 }
-.specific{
+.image-index > div {
     text-align: center;
     text-decoration: none;
 }
+
+.image-index img {
+    width: 230px;
+    height: 150px;
+}
+
 .bouton-contact{
+    justify-content: center;
+    align-items: center;
+}
+
+.bouton-contact a{
     padding: 10px;
     display: flex;
-    justify-content: center;
+    border: solid white;
+    border-radius: 20px;
+    width: fit-content;
+    text-decoration: none;
+    background-color: white;
+    color: black;
 }
-.bouton-contact :hover{
-    background-color: rgba(117, 190, 127, 0.34);
-}
+
 /* Fin Page Index*/
 
 
@@ -125,22 +156,51 @@ footer{
     justify-content: center;
     align-items: center;
 }
+.image-debut img{
+    width: 350px;
+    height: 250px;
+    margin: 20px;
+}
 /* Fin Pages des Recettes*/
 
 
 /* Page où il y a toutes les recettes répertoriées */
-.toutesrecettesimage{
-    display:flex;
+.page-toutes-recettes-images{
+    display: flex;
     flex-direction: row;
     justify-content: center;
     flex-wrap: wrap;
     align-items: center;
-    gap:25px;
-}
-.toutesrecettesimage{
+    gap: 25px;
     text-align: center;
 }
-.toutesrecettesimage a{
+.page-toutes-recettes-images img{
+    width: 200px;
+    height: 150px;
+    margin-top: 20px;
+}
+.page-toutes-recettes-images a{
+    font-size: 20px;
+    color: black;
+    text-decoration: none;
+}
+.page-toutes-recettes-images-2{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 25px;
+    text-align: center;
+}
+.page-toutes-recettes-images-2 img{
+    width: 200px;
+    height: 150px;
+    margin: 10px;
+    margin-top: 40px;
+}
+
+.page-toutes-recettes-images-2 a{
     font-size: 20px;
     color: black;
     text-decoration: none;
@@ -157,10 +217,13 @@ footer{
 .container img{
     width: 330px;
     height: 320px;
+    margin-bottom: 20px;
 }
 .texte{
     flex: 1;
-    text-align: justify; 
+    text-align: justify;
+    margin-left: 10%;
+    margin-right: 10%;
 }
 /* Fin Page Auteur */
 
@@ -183,7 +246,7 @@ form{
     gap: 10px;
     margin-bottom: 10px;
 }
-.boutton-envoi{
+.bouton-envoi{
     padding: 10px;
 }
 /* Fin Page Contact*/
