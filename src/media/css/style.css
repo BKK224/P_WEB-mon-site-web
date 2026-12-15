@@ -1,284 +1,276 @@
 /* Body */
 ul {
-    list-style-type: none;
+  list-style-type: none;
 }
-body{
-    background-color: rgb(244, 194, 194, 0.4);
-    color: rgb(84, 54, 54);
+body {
+  
+  color: rgb(84, 54, 54);
+  font-family: Arial, Helvetica, sans-serif;
+  margin: auto;
+  max-width: 2100px;
 }
 
-h1{
-    text-align: center;
+h1 {
+  text-align: center;
+}
+
+main{
+  padding: 60px 10%;
+  background-color: rgb(244, 194, 194, 0.4);
 }
 /* Fin Body */
 
-
 /* Header */
-header{  
-    display: flex;
-    font-size: x-large;
-    justify-content: space-between;
-    align-items: center;
-    gap: 20px;
-    background-color: pink;
-    height: 90px;
-    width: 100%;
-    
+header {
+  display: flex;
+  font-size: x-large;
+  justify-content: space-between;
+  align-items: center;
+  background-color: pink;
+  height: 90px;
+  width: 100%;
 }
 header p{
-    font-size: x-large;
-    font-weight: bold;
-    white-space: nowrap;
-    margin-left: 10px;
-    margin-right: 10px;
-    
+  font-weight: bold;
+  white-space: nowrap;
 }
-header > a{
-    width: 90px;
-    height: 90px;
+
+.lien-recettes {
+  border: 5px;
+  padding: 9px 18px;
+  border: 2px solid rgb(84, 54, 54);
+  text-decoration: none;
+  color: rgb(84, 54, 54);
+  white-space: nowrap;
+  border-radius: 20px;
+  width: fit-content;
 }
-.lien-recettes{
-    width: 180px;
-    margin: 20px;
-    border: 5px;
-    padding: 9px;
-    border-width: 2px;
-    border-style: solid;
-    border-color: rgb(84, 54, 54);
-    text-decoration: none;
-    color: rgb(84,54,54);
-    white-space: nowrap;
-    margin-right: 20px;
-    border-radius: 20px;
+
+.lien-recettes-header{
+  display: flex;
+  justify-items: flex-end;
+  align-items: center;
+  margin-right: 20px;
 }
-nav{
-    display: flex;
+.logo-et-nom-site{
+  display: flex;
+  align-items: center;
+  gap: 40px;
 }
-.nom-site{
-display: flex;
-align-items: center;
+
+.logo-et-nom-site a {
+  display: flex;
 }
 /* Fin Header */
 
-
 /* Footer */
-footer{
-    background-color: rgba(244, 180, 200, 0.3);
+footer {
+  background-color: rgba(244, 180, 200, 0.3);
 }
-.merci{
-    background-color: whitesmoke;
-    white-space: nowrap;
-    text-align: center;
-    height: 30px;
-    color: rgb(84, 54, 54);
+.merci {
+  background-color: whitesmoke;
+  white-space: nowrap;
+  text-align: center;
+  height: 30px;
+  color: rgb(84, 54, 54);
 }
-.liens-footer{
-    display: flex;
-    flex-direction: row;
-    justify-content: space-evenly;
-    align-items: center;
-    margin: 10px;
-    
+.liens-footer {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  align-items: center;
+  margin: 10px;
 }
-.liens-footer a{
-    display: flex;
-    width: fit-content;
-    flex-wrap: nowrap;
-    padding: 8px;
-    border: 1px solid;
-    border-radius: 10px;
-    text-decoration: none;
-    margin-right: 85px;
+.liens-footer a {
+  display: flex;
+  width: fit-content;
+  flex-wrap: nowrap;
+  padding: 9px 18px;
+  border: 1px solid;
+  border-radius: 10px;
+  text-decoration: none;
+  margin-right: 85px;
 }
-.copyright{
-    background-color: whitesmoke;
-    text-align: center;
-    color: rgb(84, 54, 54);
+.copyright {
+  background-color: whitesmoke;
+  text-align: center;
+  color: rgb(84, 54, 54);
 }
 /* Fin Footer */
-
 
 /* Page Index*/
 
 .image-main {
-    display: flex;
-    justify-content: center;
-    align-items: center;   
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 .image-main img {
-    width: 650px;
-    height: 300px;
-    margin: 30px;
+  width: 650px;
+  height: 300px;
+  margin: 30px;
 }
-.image-index{
-    display:flex;
-    flex-direction: row;
-    border-radius: 20px;
-    justify-content: space-around;
-    align-items: center;
-    flex-wrap: nowrap;
-    gap: 2rem;
-    margin: 50px;
+.image-index {
+  display: flex;
+  flex-direction: row;
+  border-radius: 20px;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 2rem;
+  margin: 50px;
 }
 .image-index > div {
-    text-align: center;
-    text-decoration: none;
+  text-align: center;
+  text-decoration: none;
 }
 
 .image-index img {
-    width: 230px;
-    height: 150px;
+  width: 230px;
+  height: 150px;
 }
 
-.bouton-contact{
-    justify-content: center;
-    align-items: center;
+.bouton-contact {
+  justify-content: center;
+  align-items: center;
 }
 
-.bouton-contact a{
-    padding: 10px;
-    display: flex;
-    border: solid white;
-    border-radius: 20px;
-    width: fit-content;
-    text-decoration: none;
-    background-color: white;
-    color: black;
+.bouton-contact a {
+  padding: 10px;
+  display: flex;
+  border: solid white;
+  border-radius: 20px;
+  width: fit-content;
+  text-decoration: none;
+  background-color: white;
+  color: black;
 }
 
 /* Fin Page Index*/
 
-
 /* Pages des Recettes*/
-.image-debut{
-    display: flex;
-    justify-content: center;
-    align-items: center;
+.image-debut {
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
-.image-debut img{
-    width: 350px;
-    height: 250px;
-    margin: 20px;
+.image-debut img {
+  width: 350px;
+  height: 250px;
+  margin: 20px;
 }
 /* Fin Pages des Recettes*/
 
-
 /* Page où il y a toutes les recettes répertoriées */
-.page-toutes-recettes-images{
-    display: flex;
-    flex-direction: row;
-    justify-content: center;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 25px;
-    text-align: center;
+.page-toutes-recettes-images {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 25px;
+  text-align: center;
 }
-.page-toutes-recettes-images img{
-    width: 200px;
-    height: 150px;
-    margin-top: 20px;
+.page-toutes-recettes-images img {
+  width: 200px;
+  height: 150px;
+  margin-top: 20px;
 }
-.page-toutes-recettes-images a{
-    font-size: 20px;
-    color: black;
-    text-decoration: none;
+.page-toutes-recettes-images a {
+  font-size: 20px;
+  color: black;
+  text-decoration: none;
 }
-.page-toutes-recettes-images-2{
-    display: flex;
-    flex-direction: row;
-    justify-content: center;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 25px;
-    text-align: center;
+.page-toutes-recettes-images-2 {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 25px;
+  text-align: center;
 }
-.page-toutes-recettes-images-2 img{
-    width: 200px;
-    height: 150px;
-    margin: 10px;
-    margin-top: 40px;
+.page-toutes-recettes-images-2 img {
+  width: 200px;
+  height: 150px;
+  margin: 10px;
+  margin-top: 40px;
 }
 
-.page-toutes-recettes-images-2 a{
-    font-size: 20px;
-    color: black;
-    text-decoration: none;
+.page-toutes-recettes-images-2 a {
+  font-size: 20px;
+  color: black;
+  text-decoration: none;
 }
 /* Fin Page où il y a toutes les recettes répertoriées */
 
 /* Page Auteur */
-.container{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap:15px;
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
 }
-.container img{
-    width: 330px;
-    height: 320px;
-    margin-bottom: 20px;
+.container img {
+  width: 330px;
+  height: 320px;
+  margin-bottom: 20px;
 }
-.texte{
-    flex: 1;
-    text-align: justify;
-    margin-left: 10%;
-    margin-right: 10%;
+.texte {
+  text-align: justify;
 }
 /* Fin Page Auteur */
 
 /*Page Contact*/
-form legend{
-    font-size: 20px;
-    font-weight: bold;
+form legend {
+  font-size: 20px;
+  font-weight: bold;
 }
-form{
-    
-    width: 350px ;
-    margin: 20px auto;
-    padding: 20px;
+form {
+  width: 350px;
+  margin: 20px auto;
+  padding: 20px;
+}
+.form-row {
+  display: flex;
+  flex-direction: column;
 
+  gap: 10px;
+  margin-bottom: 10px;
 }
-.form-row{
-    display: flex;
-    flex-direction: column;
-    
-    gap: 10px;
-    margin-bottom: 10px;
-}
-.bouton-envoi{
-    padding: 10px;
+.bouton-envoi {
+  padding: 10px;
 }
 /* Fin Page Contact*/
 
 /*Page pour chaque recettes*/
-.fieldset-ingredients{
-    border-style: dotted;
-    border-color: rgb(84, 54, 54);
-    
+.fieldset-ingredients {
+  border-style: dotted;
+  border-color: rgb(84, 54, 54);
 }
-.fieldset-instructions{
-    border-style: double;
-    border-color: rgb(84, 54, 54);
+.fieldset-instructions {
+  border-style: double;
+  border-color: rgb(84, 54, 54);
 }
-.info-sur-recette{
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-evenly;
-    gap: 5px;
+.info-sur-recette {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  gap: 5px;
 }
 .info-sur-recette p {
-    display: flex;
-    flex-direction: row;
-    flex-wrap: wrap ;
-    justify-content: space-evenly;
-    align-items: center;
-    width: fit-content;
-    border: 1.5px;
-    padding: 10px;
-    margin: 25px;
-    margin-right: 10px;
-    border-style: dashed;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  align-items: center;
+  width: fit-content;
+  border: 1.5px;
+  padding: 10px;
+  margin: 25px;
+  margin-right: 10px;
+  border-style: dashed;
 }
 
 /*Fin Page pour chaque recettes*/

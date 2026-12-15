@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,31 +11,38 @@
 
 <body>
     <header>
-        <a href="index.html">
-            <img src="/media/images/logo.png" alt="Logo">
-        </a>
-        <p>Sweet Nana</p>
-        <nav>
-            <a class="lien-recettes" href="toutes_les_recettes.html">Toutes les recettes</a>
-        </nav>
+        <div class="logo-et-nom-site">
+            <a href="/index.html">
+                <img src="/media/images/logo.png" alt="Logo du site">
+            </a>
+            <p>Sweet Nana</p>
+        </div>
+        <div class="lien-recettes-header">
+            <nav>
+                <a class="lien-recettes" href="/toutes_les_recettes.html">Toutes les recettes</a>
+            </nav>
+        </div>
     </header>
 
-    <h1>Cake au citron</h1>
+    <main>
+        <h1>Cake au citron</h1>
 
-    <div class="image-debut">
-        <img src="/media/images/cake_citron.png" alt="Cake au citron">
-    <!-- iNSERER BOX POUR TEMPS PREP ET DIFFICULTE-->
-    </div>
+        <div class="image-debut">
+            <img src="/media/images/cake_citron.png" alt="Cake au citron">
+            <!-- iNSERER BOX POUR TEMPS PREP ET DIFFICULTE-->
+        </div>
 
-    <div class="info-sur-recette">
-        <p>temps de cuisson : 45 minutes</p>
-        <p>difficulté : niveau 1</p>       
-        <p>temps de préparation : 35 minutes </p>
-    </div>
+        <div class="info-sur-recette">
+            <p>temps de cuisson : 45 minutes</p>
+            <p>difficulté : niveau 1</p>
+            <p>temps de préparation : 35 minutes </p>
+        </div>
 
-    <!--Liste des ingrédients pour la recette-->
-    <fieldset class="fieldset-ingredients">
-        <legend><h2>Ingrédients</h2></legend>
+        <!--Liste des ingrédients pour la recette-->
+        <fieldset class="fieldset-ingredients">
+            <legend>
+                <h2>Ingrédients</h2>
+            </legend>
             <ul>
                 <li>
                     <input type="checkbox" id="beurre">
@@ -69,45 +77,49 @@
                     <label for="poudre-a-lever">1 c.à.c de poudre à lever</label>
                 </li>
             </ul>
-    </fieldset>
+        </fieldset>
 
-    <!--Liste des instructions pour suivre la recette-->
-    <fieldset class="fieldset-instructions">
-        <legend><h2>Instructions</h2></legend>
-        <h4>Etape 1</h4>
-        <p>Préchauffer le four à 180° Celsius.</p>  
-        <h4>Etape 2</h4>
-        <p>Dans un bol, malaxer le zeste de 2 citrons ainsi que le sucre blanc. Laisser reposer 20 minutes.
-        </p>
-        <h4>Etape 3</h4>
-        <p>Ajouter le beurre ramolli au mélange sucre-zeste, ainsi que le sucre vanillé et le sel.</p>
-        <h4>Etape 4</h4>
-        <p>Incorporer les oeufs 1 à 1.</p>
-        <h4>Etape 5</h4>
-        <p>Ajouter la farine et la poudre à lever.</p>
-        <h4>Etape 6</h4>
-        <p>Une fois bien mélanger, ajouter le jus des 3 citrons.</p>
-        <p>Si vous souhaitez un ârome citronné plus prononcé, ajouter uniquement la moitié du jus pour l'instant
-            et rajouter le restant du jus une fois le cake sorti du four.
-        </p>
-        <h4>Etape 7</h4>
-        <p>Enfourner 45-60 minutes. N'hésitez pas à piquer le gâteau pour vérifier la cuisson.</p>
-        <h4>Etape 8</h4>
-        <p>Laisser le cake refroidir complètement avant de le démouler et de le couper.</p>
-    </fieldset>
+        <!--Liste des instructions pour suivre la recette-->
+        <fieldset class="fieldset-instructions">
+            <legend>
+                <h2>Instructions</h2>
+            </legend>
+            <h4>Etape 1</h4>
+            <p>Préchauffer le four à 180° Celsius.</p>
+            <h4>Etape 2</h4>
+            <p>Dans un bol, malaxer le zeste de 2 citrons ainsi que le sucre blanc. Laisser reposer 20 minutes.
+            </p>
+            <h4>Etape 3</h4>
+            <p>Ajouter le beurre ramolli au mélange sucre-zeste, ainsi que le sucre vanillé et le sel.</p>
+            <h4>Etape 4</h4>
+            <p>Incorporer les oeufs 1 à 1.</p>
+            <h4>Etape 5</h4>
+            <p>Ajouter la farine et la poudre à lever.</p>
+            <h4>Etape 6</h4>
+            <p>Une fois bien mélanger, ajouter le jus des 3 citrons.</p>
+            <p>Si vous souhaitez un ârome citronné plus prononcé, ajouter uniquement la moitié du jus pour l'instant
+                et rajouter le restant du jus une fois le cake sorti du four.
+            </p>
+            <h4>Etape 7</h4>
+            <p>Enfourner 45-60 minutes. N'hésitez pas à piquer le gâteau pour vérifier la cuisson.</p>
+            <h4>Etape 8</h4>
+            <p>Laisser le cake refroidir complètement avant de le démouler et de le couper.</p>
+        </fieldset>
+    </main>
 
     <footer>
         <div class="merci">
             <p>Merci pour votre visite et bon appétit ♡</p>
         </div>
         <div class="liens-footer">
-            <a href="">MENTIONS LEGALES</a>
-            <a href="auteur.html">AUTEUR</a>
-            <a href="contact.html">CONTACT</a>
+            <a href="/mentionslegales.html">MENTIONS LEGALES</a>
+            <a href="/auteur.html">AUTEUR</a>
+            <a href="/contact.html">CONTACT</a>
         </div>
         <div class="copyright">
             <p> 2026 Copyright - Sweet Nana </p>
-    </div>
+        </div>
     </footer>
 </body>
+
 </html>

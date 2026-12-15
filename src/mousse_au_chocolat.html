@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,103 +8,119 @@
     <meta name="copyright" content="  © 2026 CopyRight Sweet Nana">
     <title>Mousse au chocolat - Sweet Nana</title>
 </head>
+
 <body>
     <header>
-        <a href="index.html">
-            <img src="/media/images/logo.png" alt="Logo">
-        </a>
-        <p>Sweet Nana</p>
-        <nav>
-            <a class="lien-recettes" href="toutes_les_recettes.html">Toutes les recettes</a>
-        </nav>
+        <div class="logo-et-nom-site">
+            <a href="/index.html">
+                <img src="/media/images/logo.png" alt="Logo du site">
+            </a>
+            <p>Sweet Nana</p>
+        </div>
+        <div class="lien-recettes-header">
+            <nav>
+                <a class="lien-recettes" href="/toutes_les_recettes.html">Toutes les recettes</a>
+            </nav>
+        </div>
     </header>
 
-    <h1>Mousse au chocolat</h1>
+    <main>
+        <h1>Mousse au chocolat</h1>
 
-    <div class="image-debut">
-        <img src="/media/images/mousse_au_chocolat.png" alt="Mousse au chocolat">
-    </div>
-    
-    <div class="info-sur-recette">
-        <p>temps de cuisson : 0 minute</p>
-        <p>difficulté : niveau 2</p>       
-        <p>temps de préparation : 40 minutes </p>
-    </div>
+        <div class="image-debut">
+            <img src="/media/images/mousse_au_chocolat.png" alt="Mousse au chocolat">
+        </div>
 
-    <!--Liste des ingrédients pour la recette-->
-    <fieldset class="fieldset-ingredients">
-        <legend><h2>Ingrédients</h2></legend>
-        <ul>
-            <li>
-                <input type="checkbox" id="beurre">
-                <label for="beurre">35g de beurre</label>
-            </li>
-            <li>
-                <input type="checkbox" id="sucre">
-                <label for="sucre">4 c.à.s de sucre</label>
-            </li>
-            <li>
-                <input type="checkbox" id="oeufs">
-                <label for="oeufs">4 oeufs</label>
-            </li>
-            <li>
-                <input type="checkbox" id="chocolat">
-                <label for="chocolat">250g de chocolat noir</label>
-            </li>
-            <li>
-                <input type="checkbox" id="sucrevanille">
-                <label for="sucrevanille">1 sachet de sucre vanillé</label>
-            </li>
-            
-            <li>
-                <input type="checkbox" id="sel">
-                <label for="sel">un peu de sel</label>
-            </li>
-            <li>
-                <input type="checkbox" id="creme">
-                <label for="creme">250ml de crème liquide 35%</label>
-            </li>
-            <li>
-                <input type="checkbox" id="noix">
-                <label for="noix">60g de noix hachées au choix (optionnel)</label>
-            </li>
-        </ul>
-    </fieldset>
+        <div class="info-sur-recette">
+            <p>temps de cuisson : 0 minute</p>
+            <p>difficulté : niveau 2</p>
+            <p>temps de préparation : 40 minutes </p>
+        </div>
 
-    <!--Liste des instructions pour suivre la recette-->
-    <fieldset class="fieldset-instructions">
-        <legend><h2>Instructions</h2></legend>  
-        <h4>Etape 1</h4>
-        <p>Faire fondre le chocolat et le beurre et laisser le mélange refroidir quelques instants.</p>
-        <h4>Etape 2</h4>
-        <p>Batter les jaunes d'oeufs avec les sucres jusqu'à ce que le mélange blanchisse et triple de volume.</p>
-        <h4>Etape 3</h4>
-        <p>Ajouter y le mélange au chocolat.</p>
-        <h4>Etape 4</h4>
-        <p>Monter la crème en chantilly et incorporer la doucement à la marise au mélange.</p>
-        <h4>Etape 5</h4>
-        <p>Monter les blancs en neige et incorporer les délicatement au mélange.</p>
-        <p>Veiller à incorporer les blancs d'oeufs en dernier pour obtenir une mousse bien aérée!</p>
-        <h4>Etape 6</h4>
-        <p>Repartisser la mixture dans les récipients de votre choix et laisser les reposer <strong>24 heures.</strong></p>
-        <p>Veiller à respecter ce temps de pose pour avoir le meilleur résultat possible.</p>
-        <h4>Optionnel</h4>
-        <p>Il est possible de rajouter de la fleur de sel, des copeaux de chocolat ou même du caramel sur vos mousses.</p>
-        <p>A vous de trouver la combinaison que vous préférez.</p>
-    </fieldset>
+        <!--Liste des ingrédients pour la recette-->
+        <fieldset class="fieldset-ingredients">
+            <legend>
+                <h2>Ingrédients</h2>
+            </legend>
+            <ul>
+                <li>
+                    <input type="checkbox" id="beurre">
+                    <label for="beurre">35g de beurre</label>
+                </li>
+                <li>
+                    <input type="checkbox" id="sucre">
+                    <label for="sucre">4 c.à.s de sucre</label>
+                </li>
+                <li>
+                    <input type="checkbox" id="oeufs">
+                    <label for="oeufs">4 oeufs</label>
+                </li>
+                <li>
+                    <input type="checkbox" id="chocolat">
+                    <label for="chocolat">250g de chocolat noir</label>
+                </li>
+                <li>
+                    <input type="checkbox" id="sucrevanille">
+                    <label for="sucrevanille">1 sachet de sucre vanillé</label>
+                </li>
 
-<footer>
-    <div class="merci">
-        <p>Merci pour votre visite et bon appétit ♡</p>
-    </div>
-    <div class="liens-footer">
-        <a href="">MENTIONS LEGALES</a>
-        <a href="auteur.html">AUTEUR</a>
-        <a href="contact.html">CONTACT</a>
-    </div>
-    <div class="copyright">
-        <p> 2026 Copyright - Sweet Nana </p>
-    </div>
+                <li>
+                    <input type="checkbox" id="sel">
+                    <label for="sel">un peu de sel</label>
+                </li>
+                <li>
+                    <input type="checkbox" id="creme">
+                    <label for="creme">250ml de crème liquide 35%</label>
+                </li>
+                <li>
+                    <input type="checkbox" id="noix">
+                    <label for="noix">60g de noix hachées au choix (optionnel)</label>
+                </li>
+            </ul>
+        </fieldset>
+
+        <!--Liste des instructions pour suivre la recette-->
+        <fieldset class="fieldset-instructions">
+            <legend>
+                <h2>Instructions</h2>
+            </legend>
+            <h4>Etape 1</h4>
+            <p>Faire fondre le chocolat et le beurre et laisser le mélange refroidir quelques instants.</p>
+            <h4>Etape 2</h4>
+            <p>Batter les jaunes d'oeufs avec les sucres jusqu'à ce que le mélange blanchisse et triple de volume.</p>
+            <h4>Etape 3</h4>
+            <p>Ajouter y le mélange au chocolat.</p>
+            <h4>Etape 4</h4>
+            <p>Monter la crème en chantilly et incorporer la doucement à la marise au mélange.</p>
+            <h4>Etape 5</h4>
+            <p>Monter les blancs en neige et incorporer les délicatement au mélange.</p>
+            <p>Veiller à incorporer les blancs d'oeufs en dernier pour obtenir une mousse bien aérée!</p>
+            <h4>Etape 6</h4>
+            <p>Repartisser la mixture dans les récipients de votre choix et laisser les reposer <strong>24
+                    heures.</strong>
+            </p>
+            <p>Veiller à respecter ce temps de pose pour avoir le meilleur résultat possible.</p>
+            <h4>Optionnel</h4>
+            <p>Il est possible de rajouter de la fleur de sel, des copeaux de chocolat ou même du caramel sur vos
+                mousses.
+            </p>
+            <p>A vous de trouver la combinaison que vous préférez.</p>
+        </fieldset>
+    </main>
+
+    <footer>
+        <div class="merci">
+            <p>Merci pour votre visite et bon appétit ♡</p>
+        </div>
+        <div class="liens-footer">
+            <a href="/mentionslegales.html">MENTIONS LEGALES</a>
+            <a href="/auteur.html">AUTEUR</a>
+            <a href="/contact.html">CONTACT</a>
+        </div>
+        <div class="copyright">
+            <p> 2026 Copyright - Sweet Nana </p>
+        </div>
     </footer>
 </body>
+
 </html>

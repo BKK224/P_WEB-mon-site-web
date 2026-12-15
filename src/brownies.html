@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,106 +11,117 @@
 
 <body>
     <header>
-        <a href="index.html">
-            <img src="/media/images/logo.png" alt="Logo">
-        </a>
-        <p>Sweet Nana</p>
-        <nav>
-            <a class="lien-recettes" href="toutes_les_recettes.html">Toutes les recettes</a>
-        </nav>
+        <div class="logo-et-nom-site">
+            <a href="/index.html">
+                <img src="/media/images/logo.png" alt="Logo du site">
+            </a>
+            <p>Sweet Nana</p>
+        </div>
+        <div class="lien-recettes-header">
+            <nav>
+                <a class="lien-recettes" href="/toutes_les_recettes.html">Toutes les recettes</a>
+            </nav>
+        </div>
     </header>
 
-    <h1>Brownies</h1>
-    <div class="image-debut">
-        <img src="/media/images/brownies.png" alt="Brownies">
-    </div>
+    <main>
+        <h1>Brownies</h1>
+        <div class="image-debut">
+            <img src="/media/images/brownies.png" alt="Brownies">
+        </div>
 
-    <div class="info-sur-recette">
-        <p>temps de cuisson : 45 minutes</p>
-        <p>difficulté : niveau 1</p>       
-        <p>temps de préparation : 30 minutes </p>
-    </div>
-    <!-- iNSERER BOX POUR TEMPS PREP ET DIFFICULTE-->
+        <div class="info-sur-recette">
+            <p>temps de cuisson : 45 minutes</p>
+            <p>difficulté : niveau 1</p>
+            <p>temps de préparation : 30 minutes </p>
+        </div>
+        <!-- iNSERER BOX POUR TEMPS PREP ET DIFFICULTE-->
 
-    <!--Liste des ingrédients pour la recette-->
-    <fieldset class="fieldset-ingredients">
-        <legend><h2>Ingrédients</h2></legend>
-        <ul>
-            <li>
-                <input type="checkbox" id="beurre">
-                <label for="beurre">65g de beurre</label>
-            </li>
-            <li>
-                <input type="checkbox" id="sucre">
-                <label for="sucre">100g de sucre</label>
-            </li>
-            <li>
-                <input type="checkbox" id="oeufs">
-                <label for="oeufs">2 oeufs</label>
-            </li>
-            <li>
-                <input type="checkbox" id="chocolat">
-                <label for="chocolat">250g de chocolat noir</label>
-            </li>
-            <li>
-                <input type="checkbox" id="sucrevanille">
-                <label for="sucrevanille">1 sachet de sucre vanillé</label>
-            </li>
-            <li>
-                <input type="checkbox" id="extraitvanille">
-                <label for="extraitvanille">1 c.à.c d'extrait de vanille</label>
-            </li>
-            <li>
-                <input type="checkbox" id="sel">
-                <label for="sel">1/2 c.à.c de sel</label>
-            </li>
-            <li>
-                <input type="checkbox" id="farine">
-                <label for="farine">90g de farine</label>
-            </li>  
-            <li>
-                <input type="checkbox" id="noix">
-                <label for="noix">60g de noix hachées au choix (optionnel)</label>
-            </li>
-        </ul>  
-    </fieldset>
+        <!--Liste des ingrédients pour la recette-->
+        <fieldset class="fieldset-ingredients">
+            <legend>
+                <h2>Ingrédients</h2>
+            </legend>
+            <ul>
+                <li>
+                    <input type="checkbox" id="beurre">
+                    <label for="beurre">65g de beurre</label>
+                </li>
+                <li>
+                    <input type="checkbox" id="sucre">
+                    <label for="sucre">100g de sucre</label>
+                </li>
+                <li>
+                    <input type="checkbox" id="oeufs">
+                    <label for="oeufs">2 oeufs</label>
+                </li>
+                <li>
+                    <input type="checkbox" id="chocolat">
+                    <label for="chocolat">250g de chocolat noir</label>
+                </li>
+                <li>
+                    <input type="checkbox" id="sucrevanille">
+                    <label for="sucrevanille">1 sachet de sucre vanillé</label>
+                </li>
+                <li>
+                    <input type="checkbox" id="extraitvanille">
+                    <label for="extraitvanille">1 c.à.c d'extrait de vanille</label>
+                </li>
+                <li>
+                    <input type="checkbox" id="sel">
+                    <label for="sel">1/2 c.à.c de sel</label>
+                </li>
+                <li>
+                    <input type="checkbox" id="farine">
+                    <label for="farine">90g de farine</label>
+                </li>
+                <li>
+                    <input type="checkbox" id="noix">
+                    <label for="noix">60g de noix hachées au choix (optionnel)</label>
+                </li>
+            </ul>
+        </fieldset>
 
-    <!--Liste des instructions pour suivre la recette-->
-    <fieldset class="fieldset-instructions">
-        <legend><h2>Instructions</h2></legend>
-        <h4>Etape 1</h4>
-        <p>Préchauffer le four à 180° Celsius.</p>
-        <h4>Etape 2</h4>
-        <p>Faire fondre le beurre.</p>
-        <h4>Etape 3</h4>
-        <p>Couper finement le chocolat et rajouter le au beurre pour qu'il fonde.</p>
-        <p>Laisser tiédir quelques minutes. Il ne faut pas qu'il se fige.</p>
-        <h4>Etape 4</h4>
-        <p>Dans un grand bol, mixer les oeufs et les sucres jusqu'à ce que le mélange triple de volume.</p>
-        <h4>Etape 5</h4>
-        <p>Ajouter le sel et le mélange chocolat-beurre, puis mélanger.</p>
-        <h4>Etape 6</h4>
-        <p>Rajouter la farine.</p>
-        <p>Si souhaité, rajouter les noix hachées à cette étape.</p>
-        <h4>Etape 7</h4>
-        <p>Chemiser un moule de papier sulfurisé et graisser les bords.</p>
-        <p>Enfourner 30 minutes.</p>
-        <h4>Etape 8</h4>
-        <p>Une fois cuit, couper le directement dans le moule et laisser le refroidir complètement.</p>
-    </fieldset>
+        <!--Liste des instructions pour suivre la recette-->
+        <fieldset class="fieldset-instructions">
+            <legend>
+                <h2>Instructions</h2>
+            </legend>
+            <h4>Etape 1</h4>
+            <p>Préchauffer le four à 180° Celsius.</p>
+            <h4>Etape 2</h4>
+            <p>Faire fondre le beurre.</p>
+            <h4>Etape 3</h4>
+            <p>Couper finement le chocolat et rajouter le au beurre pour qu'il fonde.</p>
+            <p>Laisser tiédir quelques minutes. Il ne faut pas qu'il se fige.</p>
+            <h4>Etape 4</h4>
+            <p>Dans un grand bol, mixer les oeufs et les sucres jusqu'à ce que le mélange triple de volume.</p>
+            <h4>Etape 5</h4>
+            <p>Ajouter le sel et le mélange chocolat-beurre, puis mélanger.</p>
+            <h4>Etape 6</h4>
+            <p>Rajouter la farine.</p>
+            <p>Si souhaité, rajouter les noix hachées à cette étape.</p>
+            <h4>Etape 7</h4>
+            <p>Chemiser un moule de papier sulfurisé et graisser les bords.</p>
+            <p>Enfourner 30 minutes.</p>
+            <h4>Etape 8</h4>
+            <p>Une fois cuit, couper le directement dans le moule et laisser le refroidir complètement.</p>
+        </fieldset>
+    </main>
 
     <footer>
         <div class="merci">
-                <p>Merci pour votre visite et bon appétit ♡</p>
-            </div>
-            <div class="liens-footer">
-                <a href="">MENTIONS LEGALES</a>
-                <a href="auteur.html">AUTEUR</a>
-                <a href="contact.html">CONTACT</a>
-            </div>
-            <div class="copyright">
-                <p> 2026 Copyright - Sweet Nana </p>
-            </div>
+            <p>Merci pour votre visite et bon appétit ♡</p>
+        </div>
+        <div class="liens-footer">
+            <a href="/mentionslegales.html">MENTIONS LEGALES</a>
+            <a href="/auteur.html">AUTEUR</a>
+            <a href="/contact.html">CONTACT</a>
+        </div>
+        <div class="copyright">
+            <p> 2026 Copyright - Sweet Nana </p>
+        </div>
     </footer>
 </body>
+
 </html>

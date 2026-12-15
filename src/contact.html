@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,20 +11,25 @@
 
 <body>
     <header>
-        <a href="index.html">
-            <img src="/media/images/logo.png" alt="Logo">
-        </a>
-        <p>Sweet Nana</p>
-        <nav>
-            <a class="lien-recettes" href="toutes_les_recettes.html">Toutes les recettes</a>
-        </nav>
+        <div class="logo-et-nom-site">
+            <a href="/index.html">
+                <img src="/media/images/logo.png" alt="Logo du site">
+            </a>
+            <p>Sweet Nana</p>
+        </div>
+        <div class="lien-recettes-header">
+            <nav>
+                <a class="lien-recettes" href="/toutes_les_recettes.html">Toutes les recettes</a>
+            </nav>
+        </div>
     </header>
-    
-    <h1>Des questions? Un avis? Ecrivez-nous!</h1>
+
+    <main>
+        <h1>Des questions? Un avis? Ecrivez-nous!</h1>
         <form>
             <fieldset>
                 <legend>Vos coordonnées</legend>
-                <div class="form-row">  
+                <div class="form-row">
                     <label for="nom-id">Nom</label>
                     <input type="text" id="nom-id" name="nom" required maxlength="40">
                 </div>
@@ -40,26 +46,28 @@
                     <input type="tel" id="tel-id" name="tel">
                 </div>
                 <div class="form-row">
-                <label for="message-id">Mon message</label>
-                <textarea rows="4" id="message-id" name="message" required></textarea>
+                    <label for="message-id">Mon message</label>
+                    <textarea rows="4" id="message-id" name="message" required></textarea>
                 </div>
                 <div class="bouton-envoi">
-                <input type="submit" value="Envoyer">
+                    <input type="submit" value="Envoyer">
                 </div>
             </fieldset>
         </form>
+    </main>
     <footer>
         <div class="merci">
             <p>Merci pour votre visite et bon appétit ♡</p>
         </div>
         <div class="liens-footer">
-            <a href="">MENTIONS LEGALES</a>
-            <a href="auteur.html">AUTEUR</a>
-            <a href="contact.html">CONTACT</a>
+            <a href="/mentionslegales.html">MENTIONS LEGALES</a>
+            <a href="/auteur.html">AUTEUR</a>
+            <a href="/contact.html">CONTACT</a>
         </div>
         <div class="copyright">
             <p> 2026 Copyright - Sweet Nana </p>
         </div>
     </footer>
 </body>
+
 </html>
