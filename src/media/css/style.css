@@ -1,4 +1,13 @@
 /* Body */
+@media screen and(max-width : 768px)
+{
+  header{
+    width: 20%;
+  }
+  .liens-footer{
+    width: 10%;
+  }
+}
 ul {
   list-style-type: none;
 }
@@ -12,6 +21,7 @@ body {
 
 h1 {
   text-align: center;
+  margin-bottom: 80px;
 }
 
 main{
@@ -44,6 +54,8 @@ header p{
   white-space: nowrap;
   border-radius: 20px;
   width: fit-content;
+  margin: 10px;
+  
 }
 
 .lien-recettes-header{
@@ -51,6 +63,13 @@ header p{
   justify-items: flex-end;
   align-items: center;
   margin-right: 20px;
+  
+  
+}
+.lien-recettes-header :hover{
+  color: white;
+  border-color: white;
+  transition: all 0.2s ease;
 }
 .logo-et-nom-site{
   display: flex;
@@ -68,10 +87,10 @@ footer {
   background-color: rgba(244, 180, 200, 0.3);
 }
 .merci {
-  background-color: whitesmoke;
+  background-color:rgba(214, 187, 187, 0.795);
   white-space: nowrap;
   text-align: center;
-  height: 30px;
+  padding: 0.01%;
   color: rgb(84, 54, 54);
 }
 .liens-footer {
@@ -79,21 +98,28 @@ footer {
   flex-direction: row;
   justify-content: space-evenly;
   align-items: center;
-  margin: 10px;
+  padding: 1%;
 }
 .liens-footer a {
   display: flex;
   width: fit-content;
   flex-wrap: nowrap;
   padding: 9px 18px;
-  border: 1px solid;
+  border: 2px solid;
   border-radius: 10px;
   text-decoration: none;
   margin-right: 85px;
 }
+.liens-footer :hover{
+  color:rgb(84, 54, 54);
+  border-color: rgba(214, 187, 187, 0.795);
+  transition: all 0.2s ease;
+  background-color: rgba(214, 187, 187, 0.795);
+}
 .copyright {
-  background-color: whitesmoke;
+  background-color:rgba(214, 187, 187, 0.795);
   text-align: center;
+  padding: 0.01%;
   color: rgb(84, 54, 54);
 }
 /* Fin Footer */
@@ -104,6 +130,7 @@ footer {
   display: flex;
   justify-content: center;
   align-items: center;
+  margin: 35px;
 }
 
 .image-main img {
@@ -217,9 +244,7 @@ footer {
   height: 320px;
   margin-bottom: 20px;
 }
-.texte {
-  text-align: justify;
-}
+
 /* Fin Page Auteur */
 
 /*Page Contact*/
