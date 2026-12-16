@@ -21,7 +21,11 @@ body {
 
 h1 {
   text-align: center;
-  margin-bottom: 80px;
+  margin-bottom: 60px;
+}
+
+.titre-h2-contact{
+  text-align: center;
 }
 
 main{
